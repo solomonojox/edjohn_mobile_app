@@ -39,4 +39,4 @@ app-example
 
 /ios
 /android
-.env
+config.bat
